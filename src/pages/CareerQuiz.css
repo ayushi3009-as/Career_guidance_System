@@ -1,0 +1,39 @@
+.quiz-container {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+.question-block {
+  background-color: #f1f1f1;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+}
+
+.option-label {
+  display: block;
+  margin-top: 0.5rem;
+}
+
+.submit-btn {
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  background-color: #1d3557;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.result-section {
+  margin-top: 2rem;
+}
+
+.career-result-card {
+  background: #e9ecef;
+  padding: 1rem;
+  margin-top: 1rem;
+  border-left: 5px solid #457b9d;
+  border-radius: 6px;
+}

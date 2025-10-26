@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #222;
+  --card-bg: #f4f4fc;
+  --hero-start: #4a00e0;
+  --hero-end: #8e2de2;
+  --hero-text: #ffffff;
+}
+
+body.dark {
+  --bg-color: #121212;
+  --text-color: #f8f8f8;
+  --card-bg: #1e1e1e;
+  --hero-start: #1a1a1a;
+  --hero-end: #333333;
+  --hero-text: #f0f0f0;
+}
+
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: all 0.4s ease;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: calc(100% + 10px); /* places it 10px below the navbar */
+  right: 20px;
+  background: var(--card-bg);
+  color: var(--text-color);
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 900;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+
